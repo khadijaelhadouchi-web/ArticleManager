@@ -1,11 +1,11 @@
 <mxfile host="65bd71144e">
     <diagram id="UOgl-Ops6GDnX_ZQR3rj" name="Page-1">
-        <mxGraphModel dx="1242" dy="1018" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+        <mxGraphModel dx="672" dy="560" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
             <root>
                 <mxCell id="0"/>
                 <mxCell id="1" parent="0"/>
                 <mxCell id="_hzkH6k0gR5GWaFRdpPE-1" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;" value="Article" vertex="1">
-                    <mxGeometry height="265" width="200" x="99" y="166" as="geometry">
+                    <mxGeometry height="324" width="200" x="99" y="130" as="geometry">
                         <mxRectangle height="30" width="80" x="40" y="70" as="alternateBounds"/>
                     </mxGeometry>
                 </mxCell>
@@ -27,6 +27,9 @@
                 <mxCell id="_hzkH6k0gR5GWaFRdpPE-26" parent="_hzkH6k0gR5GWaFRdpPE-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt;quantité en stock&lt;/span&gt;" vertex="1">
                     <mxGeometry height="30" width="190" x="5" y="216" as="geometry"/>
                 </mxCell>
+                <mxCell id="NdNeja1GSqrLX--Hk5pH-1" parent="_hzkH6k0gR5GWaFRdpPE-1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt; date de création&lt;/span&gt;" vertex="1">
+                    <mxGeometry height="30" width="190" x="5" y="264" as="geometry"/>
+                </mxCell>
                 <mxCell id="_hzkH6k0gR5GWaFRdpPE-9" parent="1" style="swimlane;swimlaneCorners=1;whiteSpace=wrap;html=1;" value="Categorie" vertex="1">
                     <mxGeometry height="200" width="200" x="517" y="161" as="geometry"/>
                 </mxCell>
@@ -38,9 +41,6 @@
                 </mxCell>
                 <mxCell id="_hzkH6k0gR5GWaFRdpPE-20" parent="_hzkH6k0gR5GWaFRdpPE-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="description&amp;nbsp;" vertex="1">
                     <mxGeometry height="30" width="190" x="5" y="111" as="geometry"/>
-                </mxCell>
-                <mxCell id="_hzkH6k0gR5GWaFRdpPE-28" parent="_hzkH6k0gR5GWaFRdpPE-9" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgba(0, 0, 0, 0.88); font-family: &amp;quot;Nunito Sans&amp;quot;, &amp;quot;sans-serif&amp;quot;; font-size: 14px; text-align: start; white-space: pre-wrap; background-color: rgb(255, 255, 255);&quot;&gt; date de création&lt;/span&gt;" vertex="1">
-                    <mxGeometry height="30" width="190" x="5" y="151" as="geometry"/>
                 </mxCell>
                 <mxCell id="_hzkH6k0gR5GWaFRdpPE-10" parent="1" style="rounded=0;whiteSpace=wrap;html=1;" value="" vertex="1">
                     <mxGeometry height="60" width="120" x="347" y="242" as="geometry"/>
